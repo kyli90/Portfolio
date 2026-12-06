@@ -1,0 +1,79 @@
+/* ============================================================
+   Alex Carter — Portfolio · 404 page (dark theme)
+   Requires /assets/css/theme.css (shared base + variables)
+   ============================================================ */
+
+/* 404 section start */
+.page_404 {
+  padding: 40px 0;
+  background: var(--bg);
+  margin-top: 6rem;
+  min-height: 60vh;
+}
+.wrapper {
+  padding: 4rem 0 2rem;
+  height: auto;
+}
+.wrapper h1 {
+  font-size: 11rem;
+  line-height: 1;
+  text-align: center;
+  font-weight: 700;
+  background: linear-gradient(92deg, var(--gold) 5%, var(--accent) 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 2.5rem rgba(124, 140, 255, 0.35));
+}
+.msg {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.msg h3 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.msg p {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* back button */
+.backbtn {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+.backbtn .btn {
+  position: relative;
+  line-height: 0;
+  padding: 1.6rem 3rem;
+  border-radius: 0.5em;
+  transition: 0.5s;
+  color: #fff;
+  background: var(--gradient);
+  box-shadow: var(--glow);
+  text-align: center;
+}
+.backbtn .btn span {
+  font-weight: 600;
+  font-size: 1.7rem;
+}
+.backbtn .btn i {
+  margin-right: 0.5rem;
+  font-size: 1.5rem;
+  transition: 0.3s;
+}
+.backbtn .btn:hover {
+  filter: brightness(1.15);
+  transform: translateY(-0.3rem);
+}
+.backbtn .btn:hover i {
+  transform: translateX(-8px);
+}
+/* 404 section end */

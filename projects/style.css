@@ -1,0 +1,183 @@
+/* ============================================================
+   Alex Carter — Portfolio · projects page (dark theme)
+   Requires /assets/css/theme.css (shared base + variables)
+   ============================================================ */
+
+/* work section starts */
+.work {
+  background: var(--bg);
+  margin-top: 5rem;
+}
+.work h2 {
+  color: var(--text);
+  padding: 1rem;
+}
+.work .heading span {
+  color: var(--gold);
+}
+.work .button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 2rem auto;
+  width: 50%;
+  justify-content: center;
+  align-items: center;
+}
+.work .button-group .btn {
+  outline: none;
+  padding: 1rem 2rem;
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 500;
+  font-family: "Space Grotesk", sans-serif;
+}
+.work .button-group .btn:hover {
+  border-color: var(--border-strong);
+  color: var(--accent);
+}
+.work .button-group .btn.is-checked {
+  background: var(--gradient);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: var(--glow);
+}
+.work .box-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 2rem;
+}
+.work .box-container .box {
+  flex: 1 1 30rem;
+  border-radius: 1rem;
+  box-shadow: 0 0.7rem 1.6rem rgba(0, 0, 0, 0.45);
+  position: relative;
+  overflow: hidden;
+  height: 30rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.work .box-container .box:hover {
+  border-color: var(--border-strong);
+  box-shadow: 0 0.8rem 2.4rem rgba(0, 0, 0, 0.55), 0 0 2.5rem rgba(124, 140, 255, 0.15);
+}
+.work .box-container .box img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.work .box-container .box .content {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 85%;
+  left: 0;
+  background: rgba(13, 18, 34, 0.94);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+}
+.work .box-container .box .content .tag {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: 4.5rem;
+  width: 100%;
+  padding-left: 1rem;
+  background: linear-gradient(90deg, rgba(124, 140, 255, 0.18), rgba(255, 198, 104, 0.08));
+  border-bottom: 1px solid var(--border);
+}
+.work .box-container .box .content .tag h3 {
+  font-size: 2rem;
+  color: var(--gold);
+}
+.work .box-container .box:hover .content {
+  top: 25%;
+}
+.work .desc {
+  margin: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.work .desc p {
+  font-size: 1.5rem;
+  color: var(--muted);
+}
+.work .desc .btns {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 2rem;
+}
+.work .desc .btns .btn {
+  line-height: 0;
+  display: inline;
+  padding: 1.5rem 2.5rem;
+  border-radius: 0.5rem;
+  font-size: 1.5rem;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  margin-right: 2rem;
+}
+.work .desc .btns .btn:hover {
+  background: var(--gradient);
+  color: #fff;
+  box-shadow: var(--glow);
+}
+
+@media screen and (max-width: 450px) {
+  .work .button-group {
+    width: 100%;
+  }
+  .work .box-container {
+    margin: 0rem;
+  }
+  .work .box-container .grid-item .box {
+    width: 95% !important;
+  }
+}
+
+/* back to home button */
+.backbtn {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+  margin-top: 4rem;
+}
+.backbtn .btn {
+  position: relative;
+  line-height: 0;
+  padding: 1.6rem 3rem;
+  border-radius: 0.5em;
+  transition: 0.3s;
+  color: var(--accent);
+  border: 2px solid var(--accent-strong);
+  text-align: center;
+}
+.backbtn .btn span {
+  font-weight: 600;
+  font-size: 1.7rem;
+}
+.backbtn .btn i {
+  margin-right: 0.5rem;
+  font-size: 1.5rem;
+  transition: 0.3s;
+}
+.backbtn .btn:hover {
+  background: var(--gradient);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: var(--glow);
+}
+.backbtn .btn:hover i {
+  transform: translateX(-8px);
+}
+/* work section ends */
